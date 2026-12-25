@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "apps": [
+    { "k": "hudhud", "ios": true, "android": true },
+    { "k": "ayl", "ios": true, "android": true },
+    { "k": "zajel", "ios": true, "android": false },
+    { "k": "saqr", "ios": false, "android": false },
+    { "k": "ddd", "ios": false, "android": false },
+    { "k": "mujaz", "ios": false, "android": false },
+    { "k": "spoken", "ios": false, "android": false },
+    { "k": "katkout", "ios": true, "android": false }
+  ]
+}
